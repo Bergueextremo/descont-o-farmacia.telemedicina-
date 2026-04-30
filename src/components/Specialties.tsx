@@ -1,9 +1,10 @@
-import { Heart, Baby, Brain, Bone, Stethoscope, Activity, Users, Apple, Sun, Droplet, Shield, Clock, Wind, Utensils, Feather } from "lucide-react";
+import { Heart, Baby, Brain, Bone, Stethoscope, Activity, Users, Apple, Sun, Droplet, Shield, Clock, Wind, Utensils, Feather, MessageSquare } from "lucide-react";
 
 const Specialties = () => {
   const specialties = [
     { icon: Stethoscope, name: "Clínico Geral", available: "24h" },
     { icon: Heart, name: "Cardiologista" },
+    { icon: MessageSquare, name: "Psicologia", available: "Seg-Sex" },
     { icon: Baby, name: "Pediatria", available: "24h" },
     { icon: Users, name: "Médico da Família", available: "24h" },
     { icon: Sun, name: "Dermatologista" },
@@ -12,6 +13,7 @@ const Specialties = () => {
     { icon: Droplet, name: "Nefrologista" },
     { icon: Brain, name: "Neurologista" },
     { icon: Bone, name: "Ortopedista" },
+    { icon: Apple, name: "Nutricionista" },
     { icon: Shield, name: "Infectologista" },
     { icon: Clock, name: "Geriatria" },
     { icon: Activity, name: "Angiologia" },
@@ -32,7 +34,7 @@ const Specialties = () => {
             Consulta <span className="text-primary">médica</span> pertinho de você
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Tenha acesso a mais de 20 especialidades sem sair de casa.
+            Tenha acesso a 19 especialidades sem sair de casa.
           </p>
         </div>
 

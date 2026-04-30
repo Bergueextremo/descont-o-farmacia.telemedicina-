@@ -6,7 +6,7 @@ const Footer = () => {
       <div className="max-w-6xl mx-auto">
         <div className="grid md:grid-cols-3 gap-10 mb-10">
           <div>
-            <img src="/uploads/SEST SENAT LOGO .png" alt="SEST SENAT" className="h-16 mb-4 brightness-0 invert" />
+            <h2 className="text-2xl font-bold mb-4">Farmácia Descontão</h2>
             <p className="text-background/60 text-sm leading-relaxed">
               Conectando você aos melhores profissionais de saúde através da telemedicina. Uma iniciativa Medic Vision Saúde.
             </p>
@@ -53,7 +53,7 @@ const Footer = () => {
 
         <div className="border-t border-background/10 pt-8">
           <p className="text-center text-background/40 text-sm">
-            © 2026 Saúde nas Cidades — Medic Vision Saúde. Todos os direitos reservados.
+            © 2026 Farmácia Descontão — Medic Vision Saúde. Todos os direitos reservados.
           </p>
           <p className="text-center text-background/30 mt-2 text-xs">
             Desenvolvido por <a href="https://arcabergue.vercel.app/" target="_blank" rel="noopener noreferrer" className="hover:text-primary underline transition-colors">Arca Bergue</a>

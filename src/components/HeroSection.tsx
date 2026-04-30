@@ -22,7 +22,7 @@ const HeroSection = () => {
               <div className="absolute inset-0 gradient-primary rounded-[2rem] blur-3xl opacity-10 scale-95" />
               <img
                 alt="Médico na palma da mão - teleconsulta pelo celular"
-                src="/uploads/Saúde Nas Cidades.png"
+                src="/uploads/hero-image-v2.png"
                 className="relative z-10 w-full h-auto object-contain drop-shadow-2xl hover:scale-[1.02] transition-transform duration-500"
               />
             </div>
@@ -45,7 +45,7 @@ const HeroSection = () => {
                 onClick={scrollToRegistration}
                 className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-7 text-lg font-bold rounded-2xl shadow-elevated transition-all duration-300 hover:scale-[1.02] w-full sm:w-auto"
               >
-                QUERO MEU VOUCHER
+                CADASTRAR
               </Button>
             </div>
           </div>

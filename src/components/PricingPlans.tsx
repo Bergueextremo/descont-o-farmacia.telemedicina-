@@ -14,24 +14,28 @@ const PricingPlans = () => {
   const plans = [
     {
       name: "Público Geral",
-      subtitle: "(1 Titular + 4 Dependentes)",
-      price: "R$ 189,00",
+      subtitle: "(Consulta com Clínico Geral)",
+      price: "R$ 30,00",
+      badge: "Por Consulta",
       highlighted: true,
+      description: "Pagamento único por atendimento",
       features: [
-        "SEM LIMITE DE CONSULTAS",
-        "CONSULTA COM MÉDICO CLÍNICO GERAL",
-        "PRONTO ATENDIMENTO VIRTUAL 24H",
-        "ATENDIMENTO MÉDICO EM CASA VIA CELULAR",
+        "ATUALIZAR OU OBTER RECEITUÁRIOS",
+        "SOLICITAR EXAMES",
+        "ATESTADOS MÉDICOS",
+        "SOMENTE COM CLÍNICO GERAL",
+        "ATENDIMENTO VIRTUAL",
         "SEM FILAS",
         "SEM BUROCRACIAS",
-        "19 ESPECIALIDADES",
       ],
     },
     {
-      name: "Plano Trabalhador do Transporte",
+      name: "Plano Família",
       subtitle: "(1 Titular + 4 Dependentes)",
       price: "R$ 149,00",
+      badge: "Mensal",
       highlighted: false,
+      description: "Cobrança recorrente (sem ocupar o limite do cartão)",
       features: [
         "SEM LIMITE DE CONSULTAS",
         "CONSULTA COM MÉDICO CLÍNICO GERAL",
@@ -62,9 +66,9 @@ const PricingPlans = () => {
                 : "bg-white border-gray-200 shadow-md"
                 }`}
             >
-              {/* Mensal Badge */}
-              <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[#0c261c] text-white px-10 py-1.5 rounded-full text-sm font-bold z-20 border-2 border-[#84CC16] shadow-lg">
-                Mensal
+              {/* Dynamic Badge */}
+              <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-[#0c261c] text-white px-10 py-1.5 rounded-full text-sm font-bold z-20 border-2 border-[#84CC16] shadow-lg whitespace-nowrap">
+                {plan.badge}
               </div>
               {/* Header */}
               <div className={`py-8 text-center rounded-t-[2rem] ${plan.highlighted
@@ -85,7 +89,7 @@ const PricingPlans = () => {
                       <div className="flex-shrink-0">
                         <Check className="w-5 h-5 text-[#84CC16] stroke-[3]" />
                       </div>
-                      <span className="text-sm text-gray-700 font-bold">{feature}</span>
+                      <span className="text-sm text-gray-700 font-bold uppercase">{feature}</span>
                     </li>
                   ))}
                 </ul>
@@ -96,7 +100,7 @@ const PricingPlans = () => {
                     {plan.price}
                   </div>
                   <p className="text-xs text-gray-500 mt-2">
-                    Cobrança recorrente (sem ocupar o limite do cartão)
+                    {plan.description}
                   </p>
                 </div>
 

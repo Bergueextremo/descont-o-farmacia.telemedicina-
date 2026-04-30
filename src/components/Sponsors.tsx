@@ -1,9 +1,9 @@
 const Sponsors = () => {
   const sponsors = [
-    { name: "SEST SENAT", logo: "/uploads/SEST SENAT LOGO .png" },
-    { name: "SEST SENAT", logo: "/uploads/SEST SENAT LOGO .png" },
-    { name: "SEST SENAT", logo: "/uploads/SEST SENAT LOGO .png" },
-    { name: "SEST SENAT", logo: "/uploads/SEST SENAT LOGO .png" },
+    { name: "Farmácia Descontão", logo: "/uploads/descontao-logo.png" },
+    { name: "Farmácia Descontão", logo: "/uploads/descontao-logo.png" },
+    { name: "Farmácia Descontão", logo: "/uploads/descontao-logo.png" },
+    { name: "Farmácia Descontão", logo: "/uploads/descontao-logo.png" },
   ];
 
   // Duplicate 4 times so the total array is 16 items.

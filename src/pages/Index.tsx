@@ -1,6 +1,7 @@
 import Header from "@/components/Header";
 import HeroSection from "@/components/HeroSection";
 import Sponsors from "@/components/Sponsors";
+import MonthlyOffers from "@/components/MonthlyOffers";
 import Benefits from "@/components/Benefits";
 import Specialties from "@/components/Specialties";
 import Advantages from "@/components/Advantages";
@@ -18,6 +19,7 @@ const Index = () => {
       <Header />
       <HeroSection />
       <Sponsors />
+      <MonthlyOffers />
       <Benefits />
       <Specialties />
       <Advantages />

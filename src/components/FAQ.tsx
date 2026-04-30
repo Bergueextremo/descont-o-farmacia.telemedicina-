@@ -14,7 +14,7 @@ const faqItems = [
   {
     question: "Quais especialidades estão disponíveis?",
     answer:
-      "Oferecemos mais de 20 especialidades, incluindo Clínico Geral, Pediatria, Dermatologia, Cardiologia, Ortopedia, Ginecologia, Psicologia, Nutrição, entre outras. Consulte nosso time para a lista completa.",
+      "Oferecemos 19 especialidades, incluindo Clínico Geral, Pediatria, Dermatologia, Cardiologia, Ortopedia, Ginecologia, Psicologia, Nutrição, entre outras. Consulte nosso time para a lista completa.",
   },
   {
     question: "Como recebo minhas receitas e atestados?",
@@ -29,7 +29,7 @@ const faqItems = [
   {
     question: "Preciso agendar ou o atendimento é imediato?",
     answer:
-      "Para Clínico Geral, Pediatra e Médico da Família, o atendimento é 24 horas e por ordem de chegada, com tempo médio de espera inferior a 10 minutos. Para demais especialidades, é necessário agendamento prévio pela plataforma.",
+      "Para Clínico Geral, Pediatra e Médico da Família, o atendimento é 24 horas e por ordem de chegada. Para Psicologia, o atendimento é de Segunda a Sexta. Para demais especialidades, é necessário agendamento prévio pela plataforma.",
   },
   {
     question: "Os médicos são certificados?",

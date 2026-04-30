@@ -29,11 +29,9 @@ const Header = () => {
       <div className="max-w-7xl mx-auto px-4">
         <div className="flex items-center justify-between h-16 lg:h-20">
           <div className="flex-shrink-0">
-            <img
-              alt="SEST SENAT"
-              src="/uploads/SEST SENAT LOGO .png"
-              className="h-12 lg:h-20 object-scale-down"
-            />
+            <span className="text-[#113A5D] font-bold text-xl lg:text-2xl">
+              Farmácia Descontão
+            </span>
           </div>
 
           <nav className="hidden md:flex items-center gap-8">
@@ -59,7 +57,7 @@ const Header = () => {
               onClick={scrollToRegistration}
               className="bg-primary text-primary-foreground px-6 py-2 text-sm font-bold rounded-xl shadow-soft hover:opacity-90 transition-all font-bold"
             >
-              VOUCHER GRÁTIS
+              CADASTRAR
             </Button>
           </div>
 

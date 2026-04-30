@@ -175,7 +175,7 @@ const RegistrationForm = () => {
           disabled={isLoading}
           className="w-full bg-[#84CC16] hover:bg-[#84CC16]/90 text-[#113A5D] py-6 text-base font-bold rounded-xl shadow-elevated transition-all duration-300 hover:scale-[1.02] disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none mt-2"
         >
-          {isLoading ? "Processando..." : "QUERO MEU VOUCHER"}
+          {isLoading ? "Processando..." : " CADASTRAR "}
         </Button>
 
         <p className="text-xs text-white/50 text-center">

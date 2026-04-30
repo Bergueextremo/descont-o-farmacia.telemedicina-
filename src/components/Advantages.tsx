@@ -46,7 +46,7 @@ const Advantages = () => {
                             onClick={openWhatsApp}
                             className="mt-4 bg-[#84CC16] hover:bg-[#84CC16]/90 text-white px-8 py-6 text-base font-bold rounded-2xl shadow-lg transition-all duration-300 w-full sm:w-auto"
                         >
-                            QUERO MEU VOUCHER
+                            CADASTRAR
                         </Button>
                     </div>
                 </div>
